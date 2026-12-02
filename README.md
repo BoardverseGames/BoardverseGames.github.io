@@ -21,3 +21,6 @@ GitHub Pages로 공개되는 BoardVerse 공식 페이지입니다.
   한국어 섹션(`#ko`, h2) 다음 영어 섹션(`#en`, h3) · 아래 `© 2026 HYKOREA(하이코리아) · BoardVerse`.
 - 예전 어두운 디자인(`/style.css`, 체스 페이지)은 새로 쓰지 않는다.
 - 각 게임 카드는 홈페이지 index.html에 아이콘(`assets/<게임>-icon.png`, 256px)과 함께 넣는다.
+
+## BoardVerse 대표 음악 (2026-12-02 대표 결정)
+- 인트로 음악 `bgm_intro.ogg`(Suno "두뇌 게임 인트로", 12초)는 회사 대표 음악이다. 모든 게임의 시작 화면 인트로 음악으로 계속 쓴다. 기록: 각 게임의 `Assets/BoardVerse/Common/Audio/Music/SOURCE.md`.
