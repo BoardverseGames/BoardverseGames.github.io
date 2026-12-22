@@ -4,7 +4,7 @@ GitHub Pages로 공개되는 BoardVerse 공식 페이지입니다.
 
 - 주소: https://boardversegames.github.io/
 - 장기 개인정보처리방침: https://boardversegames.github.io/janggi/privacy/ (`janggi/privacy/index.html`, 그림·스타일은 `assets/`)
-- 체스 개인정보처리방침: https://boardversegames.github.io/chess/privacy/ (`chess/privacy/index.html`, 스타일은 맨 위 `style.css`)
+- 체스 개인정보처리방침: https://boardversegames.github.io/chess/privacy/ (`chess/privacy/index.html`, 2026-12-22 장기 디자인으로 다시 씀 · 아이콘 `assets/chess-icon.png`)
 - 바둑 개인정보처리방침: https://boardversegames.github.io/baduk/privacy/ (`baduk/privacy/index.html`, 장기 디자인 · 아이콘 `assets/baduk-icon.png`)
 - `/app-ads.txt`: AdMob 인증용 (플레이 스토어 개발자 웹사이트를 이 사이트 주소로 둘 것)
 - `/google24625ade64330531.html`: Google Search Console 사이트 소유 확인 파일. **지우거나 이름·내용을 바꾸지 말 것** (지우면 확인이 풀림)
@@ -19,7 +19,7 @@ GitHub Pages로 공개되는 BoardVerse 공식 페이지입니다.
 - 앞으로 **모든 게임**의 개인정보처리방침은 **장기 디자인**으로 만든다: `janggi/privacy/index.html`을 본떠
   `assets/site.css` · 위쪽 BoardVerse 로고(홈으로) · `한국어 / English` 이동 버튼 · `PRIVACY POLICY` 금색 머리글 ·
   한국어 섹션(`#ko`, h2) 다음 영어 섹션(`#en`, h3) · 아래 `© 2026 HYKOREA(하이코리아) · BoardVerse`.
-- 예전 어두운 디자인(`/style.css`, 체스 페이지)은 새로 쓰지 않는다.
+- 예전 어두운 디자인(`/style.css`)은 새로 쓰지 않는다 (체스 페이지도 2026-12-22 장기 디자인으로 바꿈).
 - 각 게임 카드는 홈페이지 index.html에 아이콘(`assets/<게임>-icon.png`, 256px)과 함께 넣는다.
 
 ## BoardVerse 대표 음악 (2026-12-02 대표 결정)
